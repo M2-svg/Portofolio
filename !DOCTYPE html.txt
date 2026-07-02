@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <style>
+        /* --- Tampilan (CSS) --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { font-size: 1.2rem; color: #1abc9c; margin-top: 10px; }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h2 { border-bottom: 2px solid #1abc9c; padding-bottom: 5px; }
+        
+        .project-card {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+        }
+        .project-card h3 { margin-top: 0; }
+        
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #2c3e50;
+            color: white;
+        }
+        a { color: #1abc9c; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <!-- --- Bagian Atas / Header --- -->
+    <header>
+        <h1>Nama Anda</h1>
+        <p>Web Developer | Desainer Grafis</p>
+    </header>
+
+    <div class="container">
+        <!-- --- Bagian Tentang Saya --- -->
+        <div class="section">
+            <h2>Tentang Saya</h2>
+            <p>Halo! Saya adalah seorang profesional yang bersemangat di bidang teknologi. Saya suka belajar hal baru dan membangun proyek-proyek menarik. Silakan lihat beberapa karya saya di bawah ini.</p>
+        </div>
+
+        <!-- --- Bagian Proyek --- -->
+        <div class="section">
+            <h2>Karya / Proyek</h2>
+            
+            <div class="project-card">
+                <h3>Proyek Pertama</h3>
+                <p>Membangun aplikasi pencatat keuangan sederhana menggunakan Python.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Proyek Kedua</h3>
+                <p>Membuat desain logo dan branding untuk kedai kopi lokal.</p>
+            </div>
+        </div>
+
+        <!-- --- Bagian Kontak --- -->
+        <div class="section">
+            <h2>Hubungi Saya</h2>
+            <p>Email: <a href="mailto:email.anda@gmail.com">email.anda@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com">Profil LinkedIn Saya</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Nama Anda. Dibuat dengan semangat.</p>
+    </footer>
+
+</body>
+</html>
